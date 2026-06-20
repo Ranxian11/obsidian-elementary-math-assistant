@@ -1,0 +1,9 @@
+{
+  "id": "elementary-math-assistant",
+  "name": "小学数学公式助手",
+  "version": "0.1.2",
+  "minAppVersion": "1.5.0",
+  "description": "通过点击符号和填写模板，快速插入小学数学公式。",
+  "author": "Codex",
+  "isDesktopOnly": false
+}

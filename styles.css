@@ -1,0 +1,53 @@
+.ema-root {
+  --ema-purple: #8b5cf6;
+  --ema-purple-soft: color-mix(in srgb, var(--ema-purple) 18%, transparent);
+  container-type: inline-size;
+  padding: 14px;
+  overflow-y: auto;
+  height: 100%;
+}
+
+.ema-header { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.ema-mark { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 8px; color: white; background: linear-gradient(135deg, #a78bfa, #6d28d9); font-weight: 800; }
+.ema-title { font-size: 16px; font-weight: 700; }
+.ema-search { display: flex; align-items: center; gap: 8px; padding: 0 10px; border: 1px solid var(--background-modifier-border); border-radius: 8px; background: var(--background-primary-alt); }
+.ema-search svg { width: 16px; color: var(--text-muted); }
+.ema-search input { width: 100%; height: 38px; border: 0; background: transparent; box-shadow: none; }
+.ema-tabs { display: grid; grid-template-columns: repeat(5, 1fr); margin: 12px 0; border-bottom: 1px solid var(--background-modifier-border); }
+.ema-tabs button { padding: 9px 2px; border: 0; border-radius: 0; background: transparent; color: var(--text-muted); box-shadow: none; }
+.ema-tabs button.is-active { color: var(--ema-purple); border-bottom: 2px solid var(--ema-purple); }
+.ema-symbol-grid { display: grid; grid-template-columns: repeat(6, minmax(36px, 1fr)); gap: 7px; }
+.ema-symbol-grid button { min-height: 40px; padding: 4px; font-size: 18px; border: 1px solid var(--background-modifier-border); background: var(--background-secondary); }
+.ema-symbol-grid button:hover { border-color: var(--ema-purple); color: var(--ema-purple); }
+.ema-section-label { margin: 14px 0 8px; color: var(--text-muted); font-size: 12px; font-weight: 650; letter-spacing: .04em; }
+.ema-template-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.ema-template { display: flex; align-items: center; gap: 9px; width: 100%; height: auto !important; min-height: 60px; padding: 9px 10px; overflow: hidden; white-space: normal; line-height: 1.2; text-align: left; border: 1px solid var(--background-modifier-border); background: var(--background-secondary); }
+.ema-template.is-selected { border-color: var(--ema-purple); background: var(--ema-purple-soft); }
+.ema-template-icon { flex: 0 0 34px; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 8px; color: var(--ema-purple); background: var(--ema-purple-soft); font-size: 20px; }
+.ema-template-text { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.ema-template-name, .ema-template-description { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ema-template-name { color: var(--text-normal); font-size: 12px; font-weight: 650; white-space: normal; line-height: 1.25; }
+.ema-template-description { color: var(--text-muted); font-size: 10px; }
+.ema-divider { height: 1px; margin: 16px -14px; background: var(--background-modifier-border); }
+.ema-form-heading { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+.ema-form-icon { flex: 0 0 34px; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 9px; background: var(--ema-purple-soft); font-size: 21px; color: var(--ema-purple); }
+.ema-form h3 { margin: 0 0 2px; font-size: 16px; }
+.ema-muted { color: var(--text-muted); font-size: 12px; }
+.ema-field { display: grid; grid-template-columns: minmax(76px, 1fr) minmax(120px, 1.5fr); align-items: center; gap: 10px; margin: 8px 0; }
+.ema-field label { color: var(--text-muted); font-size: 13px; }
+.ema-field input, .ema-field select { width: 100%; }
+.ema-preview { display: grid; place-items: center; min-height: 72px; padding: 12px; border: 1px solid var(--background-modifier-border); border-radius: 8px; background: var(--background-primary-alt); overflow-x: auto; }
+.ema-preview-error { color: var(--text-error); font-size: 12px; }
+.ema-insert { width: 100%; height: 42px; margin-top: 12px; background: linear-gradient(90deg, #7c3aed, #9b63f8) !important; font-weight: 700; }
+.ema-modes { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+.ema-modes button { display: flex; align-items: center; justify-content: center; gap: 7px; background: transparent; box-shadow: none; color: var(--text-muted); }
+.ema-modes button.is-active { color: var(--text-normal); }
+.ema-radio { width: 14px; height: 14px; border: 1px solid var(--text-muted); border-radius: 50%; }
+.ema-modes button.is-active .ema-radio { border: 4px solid var(--ema-purple); }
+.ema-empty { padding: 28px 10px; text-align: center; color: var(--text-muted); }
+
+@container (max-width: 440px) {
+  .ema-symbol-grid { grid-template-columns: repeat(4, 1fr); }
+  .ema-template-grid { grid-template-columns: 1fr; }
+  .ema-tabs { overflow-x: auto; grid-template-columns: repeat(5, minmax(58px, 1fr)); }
+}
